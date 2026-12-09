@@ -1,20 +1,25 @@
 Package: spatbiome
 Title: A Nonparametric Test for Co-Clustering in Spatial Microbiome
         Data
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person("Asmita", "Roy", , "aroy38@jh.edu", role = c("aut", "cre"))
-Description: Implements Area-adjusted Random Shift, a non-parametric test to assess co-clustering of two point patterns. The two point processes are assumed to be independently superimposed under the null hypothesis. The test is based on Ripley's bivariate K-function and uses random shifts of one of the point patterns to generate a null distribution. An area-adjusted scale factor stabilises the variance across random shifts.
+Description: Implements Area-corrected Random Shift, a non-parametric test to assess co-clustering of two point patterns. The two point processes are assumed to be independently superimposed under the null hypothesis. The test is based on Ripley's bivariate K-function and uses random shifts of one of the point patterns to generate a null distribution. An area-adjusted scale factor stabilises the variance across random shifts.
+    The optional 'MiSA' package provides the irregular observation window for
+    the README example and can be installed from GitHub at
+    <https://github.com/liuruoqian/MiSA>.
 Imports: GET, future, future.apply, parallel, spatstat.explore,
         spatstat.geom, spatstat.random
+Suggests: ggplot2, knitr, mcprogress, rmarkdown, MiSA
+VignetteBuilder: knitr
 License: AGPL (>= 3)
 Config/roxygen2/version: 8.1.0
 Encoding: UTF-8
 URL: https://github.com/asmita112358/spatbiome
 BugReports: https://github.com/asmita112358/spatbiome/issues
 NeedsCompilation: no
-Packaged: 2026-11-06 20:12:20 UTC; asmitaroy
+Packaged: 2026-12-09 18:22:11 UTC; asmitaroy
 Author: Asmita Roy [aut, cre]
 Maintainer: Asmita Roy <aroy38@jh.edu>
 Repository: CRAN
-Date/Publication: 2026-11-27 18:10:02 UTC
+Date/Publication: 2026-12-09 20:20:02 UTC
